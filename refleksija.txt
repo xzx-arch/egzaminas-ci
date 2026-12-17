@@ -1,0 +1,7 @@
+Siaip visai smagus egzaminas buvo
+
+Sunkiausia buvo testo scripto dalyje, kur reikejo pagauti, kad kaina.sh scriptas be argumentu outputina viska i 2 channelli
+
+tad reikejo surasti buda, kaip testo scripte pagauti 2 channelio outputa ir viska pervest argal i 1 channeli, taciau susitvarkem.
+
+O viskas kitas buvo plius minus normaliai, buvo idomu :D
